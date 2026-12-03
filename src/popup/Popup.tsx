@@ -140,6 +140,8 @@ const Popup: React.FC = () => {
     setView('main');
   };
 
+  const capturePage = () => { chrome.runtime.sendMessage({ type: 'capture-full-page' }); window.close(); };
+
   const openUrl = (url: string) => { chrome.tabs.create({ url }); window.close(); };
 
   const openWithProfile = (baseUrl: string, profileUrl: string) => {
@@ -289,6 +291,11 @@ const Popup: React.FC = () => {
                   }
                 </button>
               </div>
+              {/^(https?|file):/.test(tab.url) && (
+                <button onClick={capturePage} style={{ ...S.submitBtn, marginTop: 8, padding: '7px 0', fontSize: 12 }} title="Alt+Shift+P">
+                  Tüm sayfayı kopyala
+                </button>
+              )}
             </div>
           )}
 

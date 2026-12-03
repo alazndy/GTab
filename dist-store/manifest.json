@@ -20,6 +20,14 @@
       "48": "icons/icon48.png"
     }
   },
+  "commands": {
+    "capture-full-page": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "Tüm sayfayı kopyala"
+    }
+  },
   "background": {
     "service_worker": "background.js"
   },
@@ -27,6 +35,7 @@
     "storage",
     "contextMenus",
     "activeTab",
+    "scripting",
     "identity"
   ],
   "host_permissions": [
