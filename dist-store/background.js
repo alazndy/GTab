@@ -16,10 +16,6 @@ chrome.contextMenus.onClicked.addListener((info) => {
   }
 });
 
-chrome.commands.onCommand.addListener((command) => {
-  if (command === 'capture-full-page') captureFullPage();
-});
-
 chrome.runtime.onMessage.addListener((message) => {
   // The popup closes first, so that the page has focus for the clipboard.
   if (message?.type === 'capture-full-page') setTimeout(captureFullPage, 300);

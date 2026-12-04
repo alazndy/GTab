@@ -7,7 +7,7 @@
 - Build sistemi: **İki edition** — `pnpm build` (personal) / `pnpm build:store` (store)
 
 ## Son Ek (2026-12-03, Claude Kaira)
-- Dal `feat/full-page-capture`: tüm sayfayı kopyala (Alt+Shift+P ve popup düğmesi). `public/capture.js`, kaydır-birleştir, izin: `scripting` (`debugger` yok). Test: `node --test tests/capture.test.mjs`.
+- Dal `feat/full-page-capture`: tüm sayfayı kopyala (yalnız popup düğmesi; kullanıcı klavye kısayolu istemedi, kaldırıldı). `public/capture.js`, kaydır-birleştir, izin: `scripting` (`debugger` yok). Test: `node --test tests/capture.test.mjs`.
 - Elle doğrulanacak: panoya kopyalama ve indirme.
 
 ## Claude

@@ -292,7 +292,7 @@ const Popup: React.FC = () => {
                 </button>
               </div>
               {/^(https?|file):/.test(tab.url) && (
-                <button onClick={capturePage} style={{ ...S.submitBtn, marginTop: 8, padding: '7px 0', fontSize: 12 }} title="Alt+Shift+P">
+                <button onClick={capturePage} style={{ ...S.submitBtn, marginTop: 8, padding: '7px 0', fontSize: 12 }}>
                   Tüm sayfayı kopyala
                 </button>
               )}
